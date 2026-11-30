@@ -82,13 +82,6 @@ export const resetPasswordSchema = z
     path: ["confirmPassword"],
   });
 
-export interface ProfileEditValues {
-  fullName: string;
-  area: string;
-  introduction: string;
-  avatarInitials: string;
-}
-
 export const profileEditSchema = z.object({
   fullName: z
     .string()
